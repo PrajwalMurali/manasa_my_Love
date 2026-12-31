@@ -680,60 +680,57 @@ function renderLetter() {
 }
 
 // ==========================================
-// 14. Gentle Synthesized Music Box (Web Audio API)
+// 14. Background Song (assets/azhagooril.mp3)
 // ==========================================
-let audioCtx = null;
 let musicPlaying = false;
-let musicTimer = null;
-
-function playNote(freq, duration = 0.7) {
-  if (!audioCtx) return;
-  const osc = audioCtx.createOscillator();
-  const gain = audioCtx.createGain();
-  osc.type = "sine";
-  osc.frequency.value = freq;
-  gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
-  gain.gain.exponentialRampToValueAtTime(0.06, audioCtx.currentTime + 0.04);
-  gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
-  osc.connect(gain);
-  gain.connect(audioCtx.destination);
-  osc.start();
-  osc.stop(audioCtx.currentTime + duration);
-}
-
-function startMusicLoop() {
-  const melody = [523.25, 659.25, 783.99, 659.25, 587.33, 698.46, 880.0, 698.46, 523.25, 659.25, 783.99, 987.77, 880.0, 783.99, 659.25];
-  let step = 0;
-  musicTimer = setInterval(() => {
-    if (!musicPlaying) return;
-    playNote(melody[step % melody.length], 0.9);
-    step++;
-  }, 560);
-}
 
 function tryPlayMusic() {
+  const audio = document.getElementById("bg-music");
   const btn = document.getElementById("music-toggle");
-  try {
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    if (audioCtx.state === "suspended") audioCtx.resume();
-    musicPlaying = true;
-    btn.classList.add("playing");
-    btn.textContent = "🎶";
-    if (!musicTimer) startMusicLoop();
-  } catch (e) {
-    // Ignore autoplay blocks gracefully
+  if (!audio || !btn) return;
+
+  audio.volume = 0.75;
+  const playPromise = audio.play();
+  if (playPromise !== undefined) {
+    playPromise
+      .then(() => {
+        musicPlaying = true;
+        btn.classList.add("playing");
+        btn.textContent = "🎶";
+        btn.title = "Pause Azhagooril";
+      })
+      .catch(() => {
+        // Ignore autoplay blocks gracefully; user can tap the music button
+        musicPlaying = false;
+        btn.classList.remove("playing");
+        btn.textContent = "🎵";
+      });
   }
+}
+
+function pauseMusic() {
+  const audio = document.getElementById("bg-music");
+  const btn = document.getElementById("music-toggle");
+  if (!audio || !btn) return;
+
+  audio.pause();
+  musicPlaying = false;
+  btn.classList.remove("playing");
+  btn.textContent = "🎵";
+  btn.title = "Play Azhagooril";
 }
 
 function initMusicToggle() {
   const btn = document.getElementById("music-toggle");
+  const audio = document.getElementById("bg-music");
+  if (!btn || !audio) return;
+
+  btn.title = "Play Azhagooril";
   btn.addEventListener("click", () => {
-    if (!musicPlaying) {
+    if (!musicPlaying || audio.paused) {
       tryPlayMusic();
     } else {
-      musicPlaying = false;
-      btn.classList.remove("playing");
-      btn.textContent = "🎵";
+      pauseMusic();
     }
   });
 }

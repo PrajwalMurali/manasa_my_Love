@@ -6,7 +6,7 @@
 const FALLBACK_DATA = {
   subtitle: "Every moment, every heartbeat, every frame — yours forever",
   targetDate: "2027-01-01T00:00:00+05:30",
-  heroImage: "my love manasa/IMG-20261223-WA0086.jpg",
+  heroImage: "assets/hero-bg.jpg",
   story: [
     {
       id: "july12",

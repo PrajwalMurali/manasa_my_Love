@@ -149,7 +149,7 @@ const encodePath = (p) => p.split("/").map(encodeURIComponent).join("/");
 // ==========================================
 async function loadMemories() {
   try {
-    const res = await fetch("data/memories.json", { cache: "no-store" });
+    const res = await fetch(`data/memories.json?v=${Date.now()}`, { cache: "no-store" });
     if (!res.ok) throw new Error("Failed to load memories.json");
     appData = await res.json();
   } catch (err) {

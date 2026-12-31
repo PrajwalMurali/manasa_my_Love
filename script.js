@@ -85,7 +85,7 @@ const FALLBACK_DATA = {
     { src: "dkgl/IMG-20261223-WA0086.jpg", caption: "My favorite smile in the whole universe", category: "favorites" },
     { src: "dkgl/IMG-20261223-WA0074.jpg", caption: "Every frame glows brighter with you", category: "favorites" },
     { src: "dkgl/IMG-20261223-WA0099.jpg", caption: "Our little forever in one photo", category: "favorites" },
-    { src: "dkgl/IMG-20261223-WA0041.jpg", caption: "Pure peace, pure love", category: "favorites" },
+    { src: "dkgl/IMG-20261223-WA0041.jpg", caption: "1 year of celebration", category: "favorites" },
     { src: "dkgl/IMG-20261223-WA0012.jpg", caption: "Always my baby girl, Manasa", category: "sweet" },
     { src: "dkgl/IMG-20261223-WA0101.jpg", caption: "Golden moments I never want to forget", category: "sweet" },
     { src: "dkgl/3.jpg", caption: "my lovely princess", category: "favorites" },

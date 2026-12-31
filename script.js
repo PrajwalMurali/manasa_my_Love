@@ -14,7 +14,7 @@ const FALLBACK_DATA = {
       tag: "The First Sparkle",
       title: "When You Messaged Me First",
       text: "12th July — when you messaged me for the first time, I knew some new sparkle would come into my life soon, Manasa. Every time I texted you, I was already in love. I really don't know what that beautiful connection with you is — it's universal, I know.",
-      image: "my love manasa/IMG-20260719-WA0017.jpg"
+      image: "dkgl/IMG-20260719-WA0017.jpg"
     },
     {
       id: "calm",
@@ -22,7 +22,7 @@ const FALLBACK_DATA = {
       tag: "My Baby Girl",
       title: "Your Touch & Your Voice",
       text: "Your one touch makes me so calm, and your voice — I love it so much. I might be angry for my own reasons, but you are always a baby girl in my eyes, Manasa. \"I love you so much.\"",
-      image: "my love manasa/IMG-20260804-WA0028.jpg"
+      image: "dkgl/IMG-20260804-WA0028.jpg"
     },
     {
       id: "oct2",
@@ -30,7 +30,7 @@ const FALLBACK_DATA = {
       tag: "Neelsandra",
       title: "The First Time I Saw You There",
       text: "2nd October — I saw you there in Neelsandra for the first time. I didn't know what I was literally feeling — was it love, or was it my inner scaredness? I loved you throughout my heart every single time, Manasa.",
-      image: "my love manasa/IMG_20261014_132427.jpg"
+      image: "dkgl/IMG_20261014_132427.jpg"
     },
     {
       id: "sorry",
@@ -38,7 +38,7 @@ const FALLBACK_DATA = {
       tag: "My Honest Sorry",
       title: "I Am Sorry, Manasa",
       text: "I may have told no to your love — it was my bad, I never meant to hurt you, and I am truly sorry. I believe you will always remember how true I was to myself. Every time I remember saying no to your love, I ask you sorry. I am very sorry, Manasa.",
-      image: "my love manasa/IMG-20260913-WA0026.jpg"
+      image: "dkgl/IMG-20260913-WA0026.jpg"
     },
     {
       id: "movie",
@@ -46,7 +46,7 @@ const FALLBACK_DATA = {
       tag: "Movie Date",
       title: "Our Sweetly Awkward Date",
       text: "22nd — we both went on a movie date, one of the most awkward dates in our lifetime... and yet one of my absolute favorite memories because it was with you.",
-      image: "my love manasa/IMG-20261022-WA0016 (1).jpg"
+      image: "dkgl/IMG-20261022-WA0016 (1).jpg"
     },
     {
       id: "dec12",
@@ -54,7 +54,7 @@ const FALLBACK_DATA = {
       tag: "Padayappa",
       title: "Closer Than Ever",
       text: "12th December — Padayappa. Those were the days we both became much closer to each other, falling even more in love with each other's voice.",
-      image: "my love manasa/IMG_20261204_202215.jpg"
+      image: "dkgl/IMG_20261204_202215.jpg"
     },
     {
       id: "exam",
@@ -62,7 +62,7 @@ const FALLBACK_DATA = {
       tag: "R Programming",
       title: "I Loved You All Over Again",
       text: "It was the day of the exam. You taught me R programming even though you had your periods. That care and strength made me fall for you so deeply, Manasa — I loved you all over again.",
-      image: "my love manasa/IMG_20261123_173024.jpg"
+      image: "dkgl/IMG_20261123_173024.jpg"
     },
     {
       id: "hands",
@@ -70,7 +70,7 @@ const FALLBACK_DATA = {
       tag: "30 Seconds of Heaven",
       title: "Waiting All Day for Your Hand",
       text: "It was your hands that made me fall in love every time I ran for you to INDIA4 IAS. You used to hold my hand for exactly 30 seconds — and I used to wait the whole day just for that moment, Manasa.",
-      image: "my love manasa/IMG_20261221_201659.jpg"
+      image: "dkgl/IMG_20261221_201659.jpg"
     }
   ],
   quotes: [
@@ -82,39 +82,39 @@ const FALLBACK_DATA = {
     "You turned ordinary college days into stories my heart will smile about forever."
   ],
   photos: [
-    { src: "my love manasa/IMG-20261223-WA0086.jpg", caption: "My favorite smile in the whole universe", category: "favorites" },
-    { src: "my love manasa/IMG-20261223-WA0074.jpg", caption: "Every frame glows brighter with you", category: "favorites" },
-    { src: "my love manasa/IMG-20261223-WA0099.jpg", caption: "Our little forever in one photo", category: "favorites" },
-    { src: "my love manasa/IMG-20261223-WA0041.jpg", caption: "Pure peace, pure love", category: "favorites" },
-    { src: "my love manasa/IMG-20261223-WA0012.jpg", caption: "Always my baby girl, Manasa", category: "sweet" },
-    { src: "my love manasa/IMG-20261223-WA0101.jpg", caption: "Golden moments I never want to forget", category: "sweet" },
-    { src: "my love manasa/3.jpg", caption: "A love that feels universal", category: "favorites" },
-    { src: "my love manasa/file_0000000017e08211a91068d68f1871db.png", caption: "Our magic captured forever", category: "favorites" },
-    { src: "my love manasa/IMG-20260215-WA0009.jpg", caption: "Before July even knew what was coming", category: "memories" },
-    { src: "my love manasa/IMG-20260705-WA0006.jpg", caption: "July sparkle in the air", category: "memories" },
-    { src: "my love manasa/IMG-20260719-WA0017.jpg", caption: "Right after 12th July changed everything", category: "memories" },
-    { src: "my love manasa/IMG-20260804-WA0028.jpg", caption: "Already falling deeper in August", category: "sweet" },
-    { src: "my love manasa/IMG-20260820-WA0007.jpg", caption: "My calm in the middle of chaos", category: "sweet" },
-    { src: "my love manasa/IMG-20260913-WA0026.jpg", caption: "True to my heart, always yours", category: "memories" },
-    { src: "my love manasa/IMG-20260925-WA0012.jpg", caption: "Every notification from you lit up my day", category: "sweet" },
-    { src: "my love manasa/IMG-20261022-WA0016 (1).jpg", caption: "22nd — our awkward, unforgettable movie date", category: "dates" },
-    { src: "my love manasa/IMG-20261022-WA0022.jpg", caption: "Still smiling about that movie date", category: "dates" },
-    { src: "my love manasa/IMG-20261027-WA0009.jpg", caption: "October warmth with you", category: "dates" },
-    { src: "my love manasa/IMG-20261027-WA0011.jpg", caption: "Late-night thoughts of your voice", category: "sweet" },
-    { src: "my love manasa/IMG_20250816_205212.jpg", caption: "my mother telling your name", category: "memories" },
-    { src: "my love manasa/IMG_20251022_165035.jpg", caption: "Quiet moments that stayed loud in my heart", category: "memories" },
-    { src: "my love manasa/IMG_20251023_085233.jpg", caption: "Morning light and sweet thoughts", category: "sweet" },
-    { src: "my love manasa/IMG_20251127_202445_511.jpg", caption: "Every chapter led me to you", category: "memories" },
-    { src: "my love manasa/IMG_20260110_171444.jpg", caption: "Looking back at where this year began", category: "memories" },
-    { src: "my love manasa/IMG_20260620_180617.jpg", caption: "Golden hour before our story began", category: "memories" },
-    { src: "my love manasa/IMG_20260620_180742.jpg", caption: "Soft skies, big dreams", category: "memories" },
-    { src: "my love manasa/IMG_20260620_180747.jpg", caption: "Counting down to brighter days", category: "memories" },
-    { src: "my love manasa/IMG_20260620_180751.jpg", caption: "Just wait till you meet the rest of the year", category: "memories" },
-    { src: "my love manasa/IMG_20261014_132427.jpg", caption: "October days & Neelsandra memories", category: "dates" },
-    { src: "my love manasa/IMG_20261026_140722.jpg", caption: "Every smile worth running across town for", category: "dates" },
-    { src: "my love manasa/IMG_20261123_173024.jpg", caption: "You taught me more than just R programming", category: "dates" },
-    { src: "my love manasa/IMG_20261204_202215.jpg", caption: "Closer every single day in December", category: "dates" },
-    { src: "my love manasa/IMG_20261221_201659.jpg", caption: "30 seconds of holding your hand = forever", category: "favorites" }
+    { src: "dkgl/IMG-20261223-WA0086.jpg", caption: "My favorite smile in the whole universe", category: "favorites" },
+    { src: "dkgl/IMG-20261223-WA0074.jpg", caption: "Every frame glows brighter with you", category: "favorites" },
+    { src: "dkgl/IMG-20261223-WA0099.jpg", caption: "Our little forever in one photo", category: "favorites" },
+    { src: "dkgl/IMG-20261223-WA0041.jpg", caption: "Pure peace, pure love", category: "favorites" },
+    { src: "dkgl/IMG-20261223-WA0012.jpg", caption: "Always my baby girl, Manasa", category: "sweet" },
+    { src: "dkgl/IMG-20261223-WA0101.jpg", caption: "Golden moments I never want to forget", category: "sweet" },
+    { src: "dkgl/3.jpg", caption: "A love that feels universal", category: "favorites" },
+    { src: "dkgl/file_0000000017e08211a91068d68f1871db.png", caption: "Our magic captured forever", category: "favorites" },
+    { src: "dkgl/IMG-20260215-WA0009.jpg", caption: "Before July even knew what was coming", category: "memories" },
+    { src: "dkgl/IMG-20260705-WA0006.jpg", caption: "July sparkle in the air", category: "memories" },
+    { src: "dkgl/IMG-20260719-WA0017.jpg", caption: "Right after 12th July changed everything", category: "memories" },
+    { src: "dkgl/IMG-20260804-WA0028.jpg", caption: "Already falling deeper in August", category: "sweet" },
+    { src: "dkgl/IMG-20260820-WA0007.jpg", caption: "My calm in the middle of chaos", category: "sweet" },
+    { src: "dkgl/IMG-20260913-WA0026.jpg", caption: "True to my heart, always yours", category: "memories" },
+    { src: "dkgl/IMG-20260925-WA0012.jpg", caption: "Every notification from you lit up my day", category: "sweet" },
+    { src: "dkgl/IMG-20261022-WA0016 (1).jpg", caption: "22nd — our awkward, unforgettable movie date", category: "dates" },
+    { src: "dkgl/IMG-20261022-WA0022.jpg", caption: "Still smiling about that movie date", category: "dates" },
+    { src: "dkgl/IMG-20261027-WA0009.jpg", caption: "October warmth with you", category: "dates" },
+    { src: "dkgl/IMG-20261027-WA0011.jpg", caption: "Late-night thoughts of your voice", category: "sweet" },
+    { src: "dkgl/IMG_20250816_205212.jpg", caption: "my mother telling your name", category: "memories" },
+    { src: "dkgl/IMG_20251022_165035.jpg", caption: "Quiet moments that stayed loud in my heart", category: "memories" },
+    { src: "dkgl/IMG_20251023_085233.jpg", caption: "Morning light and sweet thoughts", category: "sweet" },
+    { src: "dkgl/IMG_20251127_202445_511.jpg", caption: "Every chapter led me to you", category: "memories" },
+    { src: "dkgl/IMG_20260110_171444.jpg", caption: "Looking back at where this year began", category: "memories" },
+    { src: "dkgl/IMG_20260620_180617.jpg", caption: "Golden hour before our story began", category: "memories" },
+    { src: "dkgl/IMG_20260620_180742.jpg", caption: "Soft skies, big dreams", category: "memories" },
+    { src: "dkgl/IMG_20260620_180747.jpg", caption: "Counting down to brighter days", category: "memories" },
+    { src: "dkgl/IMG_20260620_180751.jpg", caption: "Just wait till you meet the rest of the year", category: "memories" },
+    { src: "dkgl/IMG_20261014_132427.jpg", caption: "October days & Neelsandra memories", category: "dates" },
+    { src: "dkgl/IMG_20261026_140722.jpg", caption: "Every smile worth running across town for", category: "dates" },
+    { src: "dkgl/IMG_20261123_173024.jpg", caption: "You taught me more than just R programming", category: "dates" },
+    { src: "dkgl/IMG_20261204_202215.jpg", caption: "Closer every single day in December", category: "dates" },
+    { src: "dkgl/IMG_20261221_201659.jpg", caption: "30 seconds of holding your hand = forever", category: "favorites" }
   ],
   letter: {
     greeting: "My Dearest Manasa,",

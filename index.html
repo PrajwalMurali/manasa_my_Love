@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027, Manasa ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background Canvas for Stars, Fireworks & Heart Cursor Trail -->
+  <canvas id="sky-canvas" aria-hidden="true"></canvas>
+  <div id="ambient-hearts" aria-hidden="true"></div>
+  <div id="cursor-hearts" aria-hidden="true"></div>
+
+  <!-- Opening Heart Envelope Curtain -->
+  <div id="entry-curtain" class="entry-curtain" role="dialog" aria-label="New Year Surprise Envelope">
+    <div class="curtain-glow"></div>
+    <div class="curtain-content">
+      <p class="curtain-eyebrow">A Midnight Surprise • 2026 → 2027</p>
+      <h1 class="curtain-title">For My Baby Girl, Manasa</h1>
+      <p class="curtain-subtitle">
+        I built a little universe filled with our memories, my heart, and a thousand hearts just for you.
+      </p>
+      <button id="open-surprise-btn" class="heart-seal-btn" type="button" aria-label="Open your New Year surprise">
+        <span class="seal-pulse"></span>
+        <span class="seal-heart">❤</span>
+        <span class="seal-label">Tap to Open Our 2027</span>
+      </button>
+      <p class="curtain-hint">Move your mouse or tap anywhere for hearts ✨</p>
+    </div>
+  </div>
+
+  <!-- Floating Top Controls -->
+  <nav class="floating-nav" aria-label="Quick navigation">
+    <a href="#countdown" class="nav-pill">Countdown</a>
+    <a href="#story" class="nav-pill">Our Story</a>
+    <a href="#thirty-seconds" class="nav-pill">30s Hand Hold</a>
+    <a href="#gallery" class="nav-pill">All 33 Photos</a>
+    <a href="#lanterns" class="nav-pill">2027 Wishes</a>
+    <a href="#letter" class="nav-pill">Love Letter</a>
+    <button id="music-toggle" class="nav-icon-btn" type="button" title="Toggle romantic melody" aria-label="Toggle music">
+      🎵
+    </button>
+  </nav>
+
+  <main id="app" class="app-main">
+    <!-- Hero + Heart Locket Countdown -->
+    <section id="countdown" class="hero-section">
+      <div class="hero-backdrop">
+        <img id="hero-bg-img" src="my love manasa/IMG-20261223-WA0086.jpg" alt="Manasa and Prajwal" />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-inner container">
+        <span class="hero-badge">✨ Midnight With You • Happy New Year 2027 ✨</span>
+        <h1 class="hero-script">Happy New Year 2027</h1>
+        <h2 class="hero-name">My Dearest <span>Manasa</span></h2>
+        <p class="hero-tagline" id="hero-subtitle">
+          Every moment, every heartbeat, every frame — yours forever
+        </p>
+
+        <!-- Glowing Heart Locket Countdown -->
+        <div class="locket-wrapper">
+          <div class="heart-locket">
+            <div class="locket-inner">
+              <p class="locket-caption" id="countdown-label">Counting down to our 2027</p>
+              <div class="countdown-grid" id="countdown-grid">
+                <div class="time-box">
+                  <span id="cd-days">00</span>
+                  <small>Days</small>
+                </div>
+                <div class="time-box">
+                  <span id="cd-hours">00</span>
+                  <small>Hours</small>
+                </div>
+                <div class="time-box">
+                  <span id="cd-mins">00</span>
+                  <small>Mins</small>
+                </div>
+                <div class="time-box">
+                  <span id="cd-secs">00</span>
+                  <small>Secs</small>
+                </div>
+              </div>
+              <div id="midnight-banner" class="midnight-banner hidden">
+                🎆 Happy New Year 2027, My Love! 🎆
+              </div>
+            </div>
+          </div>
+          <button id="fireworks-btn" class="glow-btn" type="button">
+            Shower Hearts &amp; Fireworks 💖
+          </button>
+        </div>
+
+        <div class="scroll-cue">
+          <span>Scroll into our memories</span>
+          <div class="scroll-heart">♥</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Memory Strip (Quick Visual Peek) -->
+    <section class="marquee-section" aria-label="Memory filmstrip">
+      <div class="marquee-track" id="marquee-track"></div>
+    </section>
+
+    <!-- Our Love Story Timeline -->
+    <section id="story" class="story-section container">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Every Chapter of Us</p>
+        <h2 class="script-title">From 12th July to Forever</h2>
+        <p class="section-desc">
+          The moments, the voice, the sorrys, the awkward laughs, and the 30 seconds I waited all day for.
+        </p>
+      </div>
+
+      <div id="story-timeline" class="timeline"></div>
+    </section>
+
+    <!-- Interactive 30-Second Hand-Hold Easter Egg -->
+    <section id="thirty-seconds" class="hold-section container">
+      <div class="hold-card reveal">
+        <p class="eyebrow">INDIA4 IAS Special</p>
+        <h2 class="script-title">Hold My Hand for 30 Seconds</h2>
+        <p class="hold-desc">
+          "You used to hold my hand for exactly 30 seconds — and I used to wait the whole day just for that moment, Manasa."
+        </p>
+
+        <div class="hold-interactive">
+          <div class="hold-ring-wrap">
+            <svg class="hold-ring" viewBox="0 0 180 180" aria-hidden="true">
+              <circle class="ring-bg" cx="90" cy="90" r="80"></circle>
+              <circle id="hold-progress" class="ring-progress" cx="90" cy="90" r="80"></circle>
+            </svg>
+            <button id="hold-btn" class="hold-heart-btn" type="button">
+              <span class="hold-icon">🤝</span>
+              <span id="hold-timer">0s / 30s</span>
+            </button>
+          </div>
+          <p id="hold-status" class="hold-status">
+            Press &amp; hold (or tap once to start) and let me hold you close for 30 seconds…
+          </p>
+          <div id="hold-secret" class="hold-secret hidden">
+            ❤️ 30 seconds complete — and I'm still not ready to let go. Happy New Year 2027, my baby girl.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Jar of Beautiful Quotes -->
+    <section id="quotes" class="quotes-section container">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A Whole Year of Happiness</p>
+        <h2 class="script-title">Our Jar of 2026 Love Notes</h2>
+        <p class="section-desc">Tap the glowing heart jar to pull a memory quote from this beautiful year.</p>
+      </div>
+
+      <div class="jar-layout reveal">
+        <button id="quote-jar-btn" class="jar-card" type="button">
+          <div class="jar-hearts">💖 💕 💗 💓</div>
+          <span class="jar-cta">Tap to Pick a Quote</span>
+        </button>
+
+        <div class="quote-display-card">
+          <div class="quote-mark">“</div>
+          <p id="quote-text" class="quote-text">
+            In a year full of changing days, you were my favorite constant — every laugh, every text, every quiet second beside you.
+          </p>
+          <div class="quote-footer">
+            <span id="quote-index">Note 1 of 6</span>
+            <button id="next-quote-btn" class="mini-btn" type="button">Next Note ♥</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Polaroid Gallery (ALL 33 Photos) -->
+    <section id="gallery" class="gallery-section container">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Every Single Frame</p>
+        <h2 class="script-title">All 33 Memories of Us</h2>
+        <p class="section-desc">
+          Loaded dynamically with every single photo in our folder. Tap any polaroid to view it up close.
+        </p>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Filter photos">
+        <button class="filter-btn active" data-filter="all" type="button">All (33)</button>
+        <button class="filter-btn" data-filter="favorites" type="button">Favorites</button>
+        <button class="filter-btn" data-filter="dates" type="button">Dates &amp; Days</button>
+        <button class="filter-btn" data-filter="sweet" type="button">Sweet Moments</button>
+        <button class="filter-btn" data-filter="memories" type="button">2025–2026</button>
+      </div>
+
+      <div id="polaroid-grid" class="polaroid-grid"></div>
+    </section>
+
+    <!-- Sky Lanterns for 2027 -->
+    <section id="lanterns" class="lanterns-section container">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Send a Wish to the Sky</p>
+        <h2 class="script-title">2027 Wish Lanterns</h2>
+        <p class="section-desc">Tap any lantern to release it, or write your own wish for us in 2027.</p>
+      </div>
+
+      <div class="lantern-input-wrap reveal">
+        <input
+          id="custom-wish-input"
+          type="text"
+          maxlength="90"
+          placeholder="Write a 2027 wish for us, Manasa…"
+          aria-label="Write a 2027 wish"
+        />
+        <button id="send-wish-btn" class="glow-btn" type="button">Release Lantern 🏮</button>
+      </div>
+
+      <div id="lantern-stage" class="lantern-stage"></div>
+    </section>
+
+    <!-- Final Wax-Sealed Love Letter -->
+    <section id="letter" class="letter-section container">
+      <div class="section-heading reveal">
+        <p class="eyebrow">One Last Promise</p>
+        <h2 class="script-title">A Letter for You, Manasa</h2>
+      </div>
+
+      <div class="letter-wrapper reveal">
+        <div class="letter-paper" id="letter-paper">
+          <div class="letter-stamp">2027 ♥</div>
+          <h3 id="letter-greeting" class="letter-greeting">My Dearest Manasa,</h3>
+          <div id="letter-body" class="letter-body"></div>
+          <div class="letter-signoff">
+            <p id="letter-signoff-text">Forever yours, with all my heart,</p>
+            <p id="letter-signature" class="signature">Prajwal</p>
+          </div>
+          <div class="letter-actions">
+            <button id="final-heart-burst" class="glow-btn" type="button">
+              I Love You Too ❤️
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <p class="footer-script">Happy New Year 2027, Manasa</p>
+      <p class="footer-sub">Made with endless love, code, and every heartbeat by Prajwal ❤️</p>
+      <button id="back-to-top" class="mini-btn" type="button">Back to the Stars ↑</button>
+    </footer>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button id="lb-close" class="lb-close" type="button" aria-label="Close photo">✕</button>
+    <button id="lb-prev" class="lb-nav lb-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure class="lb-figure">
+      <img id="lb-img" src="" alt="" />
+      <figcaption id="lb-caption"></figcaption>
+      <span id="lb-counter" class="lb-counter"></span>
+    </figure>
+    <button id="lb-next" class="lb-nav lb-next" type="button" aria-label="Next photo">›</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

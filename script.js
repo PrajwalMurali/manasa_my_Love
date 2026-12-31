@@ -100,7 +100,7 @@ const FALLBACK_DATA = {
     { src: "dkgl/IMG-20261022-WA0016 (1).jpg", caption: "22nd — our awkward, unforgettable movie date", category: "dates" },
     { src: "dkgl/IMG-20261022-WA0022.jpg", caption: "Still smiling about that movie date", category: "dates" },
     { src: "dkgl/IMG-20261027-WA0009.jpg", caption: "October warmth with you", category: "dates" },
-    { src: "dkgl/IMG-20261027-WA0011.jpg", caption: "Late-night thoughts of your voice", category: "sweet" },
+    { src: "dkgl/IMG-20261027-WA0011.jpg", caption: "favourite mirror selfie", category: "sweet" },
     { src: "dkgl/IMG_20250816_205212.jpg", caption: "my mother telling your name", category: "memories" },
     { src: "dkgl/IMG_20251022_165035.jpg", caption: "Quiet moments that stayed loud in my heart", category: "memories" },
     { src: "dkgl/IMG_20251023_085233.jpg", caption: "Morning light and sweet thoughts", category: "sweet" },

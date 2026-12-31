@@ -93,7 +93,7 @@ const FALLBACK_DATA = {
     { src: "dkgl/IMG-20260215-WA0009.jpg", caption: "Before July even knew what was coming", category: "memories" },
     { src: "dkgl/IMG-20260705-WA0006.jpg", caption: "July sparkle in the air", category: "memories" },
     { src: "dkgl/IMG-20260719-WA0017.jpg", caption: "Right after 12th July changed everything", category: "memories" },
-    { src: "dkgl/IMG-20260804-WA0028.jpg", caption: "Already falling deeper in August", category: "sweet" },
+    { src: "dkgl/IMG-20260804-WA0028.jpg", caption: "my first bite on your chicks", category: "sweet" },
     { src: "dkgl/IMG-20260820-WA0007.jpg", caption: "My calm in the middle of chaos", category: "sweet" },
     { src: "dkgl/IMG-20260913-WA0026.jpg", caption: "my maddness", category: "memories" },
     { src: "dkgl/IMG-20260925-WA0012.jpg", caption: "Every notification from you lit up my day", category: "sweet" },
